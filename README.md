@@ -9,7 +9,6 @@
 
 - **기간:** 2026.05.01 – 2026.06.26
 - **형태:** 팀 프로젝트 · 공모전
-- **내 역할:** 프론트엔드·메인 백엔드 저장소 커밋 전부(17/17), RAG 서버 저장소 커밋 7/11(배포 번들·의미 검증 레이어·TPO 문장 보정)
 - **진행 상태:** 완성
 - **저장소:** [culture_frontend](https://github.com/hyunsung213/culture_frontend) (프론트엔드) · [culture_backend](https://github.com/hyunsung213/culture_backend) (백엔드) · [RAG-LLM](https://github.com/hyunsung213/RAG-LLM) (AI 서버)
 - **배포:** https://culture-frontend-eosin.vercel.app/
